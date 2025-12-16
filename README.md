@@ -282,3 +282,4 @@ Aspiring Data Analyst
 
 Skills: Python | SQL | Power BI | Data Visualization
 
+
